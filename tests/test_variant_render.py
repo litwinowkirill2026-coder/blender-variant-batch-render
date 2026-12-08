@@ -30,7 +30,11 @@ def test_batch():
     mod.register()
     bpy.ops.wm.read_factory_settings(use_empty=True)
     scene = bpy.context.scene
-    scene.render.engine = "BLENDER_WORKBENCH"
+    # Cycles on the CPU renders headless on CI runners without OpenGL.
+    scene.render.engine = "CYCLES"
+    scene.cycles.device = "CPU"
+    scene.cycles.samples = 1
+    scene.cycles.use_denoising = False
     scene.render.resolution_x, scene.render.resolution_y = 64, 48
     bpy.ops.mesh.primitive_cube_add()
     body = bpy.context.active_object
