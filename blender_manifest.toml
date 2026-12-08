@@ -1,0 +1,22 @@
+schema_version = "1.0.0"
+
+id = "variant_batch_render"
+version = "1.0.0"
+name = "Variant Batch Render"
+tagline = "Render product variants from a CSV table, with contact sheet"
+maintainer = "Kirill Litvinov"
+type = "add-on"
+website = "https://github.com/litwinowkirill2026-coder/blender-variant-batch-render"
+
+tags = ["Render", "Pipeline"]
+
+blender_version_min = "4.4.0"
+
+license = ["SPDX:GPL-3.0-or-later"]
+copyright = ["2026 Kirill Litvinov"]
+
+[permissions]
+files = "Read the variant table and write renders and the gallery"
+
+[build]
+paths_exclude_pattern = ["__pycache__/", "/.git/", "/tests/", "/docs/", "*.zip", "/.github/"]

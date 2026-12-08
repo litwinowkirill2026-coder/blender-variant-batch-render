@@ -1,0 +1,7 @@
+name,camera,frame,show,hide,materials,set
+coral_chrome,Hero,1,Label,,Bottle=Coral;Cap=Chrome,
+ocean_brass,Hero,1,Label,,Bottle=Ocean;Cap=Brass,Light.Key.energy=750
+mint_cork,Hero,1,,Label,Bottle=Mint;Cap=Cork,
+graphite_brass,Hero,1,Label,,Bottle=Graphite;Cap=Brass,Light.Rim.energy=900
+coral_top,Top,1,Label,,Bottle=Coral;Cap=Chrome,
+ocean_top_no_label,Top,1,,Label,Bottle=Ocean;Cap=Chrome,
