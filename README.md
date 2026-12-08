@@ -1,5 +1,7 @@
 # Variant Batch Render
 
+[![CI](https://github.com/litwinowkirill2026-coder/blender-variant-batch-render/actions/workflows/ci.yml/badge.svg)](https://github.com/litwinowkirill2026-coder/blender-variant-batch-render/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/litwinowkirill2026-coder/blender-variant-batch-render)](https://github.com/litwinowkirill2026-coder/blender-variant-batch-render/releases/latest) ![Blender 4.4+](https://img.shields.io/badge/Blender-4.4%2B-orange)
+
 **Render every product variant (colours, materials, cameras, parts on and off) from one CSV table, and get a contact sheet and an HTML gallery for the client.**
 
 ![Contact sheet produced by the add-on](docs/contact_sheet.png)
@@ -42,7 +44,7 @@ Comma, semicolon and tab delimiters are detected automatically, so tables export
 
 ## Install
 
-Blender 4.4 or newer (tested on 5.3). *Edit → Preferences → Get Extensions → ⌄ → Install from Disk…* The panel is in *Properties → Output*.
+Blender 4.4 or newer (tested on 5.3). Download the ZIP from [Releases](../../releases/latest), then *Edit → Preferences → Get Extensions → ⌄ → Install from Disk…* The panel is in *Properties → Output*.
 
 ## Tests
 
